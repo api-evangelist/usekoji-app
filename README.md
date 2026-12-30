@@ -1,4 +1,4 @@
-# Koji · Brand DNA
+# Koji
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Koji · Brand DNA is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usekoji.app/
+Koji is a French AI video-ad production app for e-commerce brands and agencies, published by La Cuisine. It turns a script into a finished, edited ad featuring the customer's real product: script and ElevenLabs voice-over, word-level timing, visual analysis, character casting, storyboard, images, clips, subtitles, music and export, running on the user's own fal or Kie.ai API keys. Koji also offers a beta remote MCP server at https://tool.usekoji.app/mcp so Claude, ChatGPT and Claude Code can create projects, fill in the brand sheet from a website, and drive production inside the app.
+
+**Areas:** Company · Video Generation · Advertising · Generative AI · E-Commerce · Marketing · MCP · Artificial Intelligence
+
+## Koji on APIs.io
+
+Everything profiled for Koji is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usekoji-app/](https://apis.io/providers/usekoji-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Koji MCP Server](https://apis.io/apis/usekoji-app/koji-mcp/) — Beta remote Model Context Protocol server that lets Claude, ChatGPT (developer mode) and Claude Code drive Koji: create projects in any format, write…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Koji Authentication](https://apis.io/security/usekoji-app/usekoji-app-authentication/)
+- [Koji Domain Security](https://apis.io/security/usekoji-app/usekoji-app-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Koji Scopes](https://apis.io/scopes/usekoji-app/usekoji-app-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Koji Plans Pricing](https://apis.io/plans/usekoji-app/usekoji-app-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Koji Rate Limits](https://apis.io/rate-limits/usekoji-app/usekoji-app-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usekoji.app/)
+- [Documentation](https://usekoji.app/en/mcp/)
+- [Pricing](https://usekoji.app/en/#carte)
+- [Support](https://discord.gg/bM5xmDnPas)
+- [Terms of service](https://usekoji.app/legal/cgv)
+- [Privacy policy](https://usekoji.app/legal/confidentialite)
+
+## API Evangelist rating
+
+**Kin Score 26.2** — emerging · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 59.1 |
+
+**Agent readiness 23.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 27.9** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usekoji-app/](https://apis.io/providers/usekoji-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Koji: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usekoji-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
